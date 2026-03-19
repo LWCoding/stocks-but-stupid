@@ -1,0 +1,13 @@
+[
+  {
+    "id": "cd2f8c07405f5fecc11bc2c9",
+    "username": "testuser",
+    "password": "$2a$08$VXqDwU9HYGix4HddD2m5Uez4Cdv0hZTX8buYKI571S6Ka8AkRyMHi",
+    "balance": 10000,
+    "worth": 10000,
+    "stocksBought": 0,
+    "highestMoney": 10000,
+    "highestWorth": 10000,
+    "stocks": []
+  }
+]

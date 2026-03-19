@@ -1,0 +1,478 @@
+[
+    {
+        "code": "ADVT",
+        "price": 1245.50,
+        "lastChange": 0.35,
+        "category": "Advertising",
+        "eventBoost": 0,
+        "eventRotations": 0,
+        "changes": [
+            { "change": -0.12, "date": "(03/19) 06:00" },
+            { "change": 0.58, "date": "(03/19) 06:30" },
+            { "change": -0.27, "date": "(03/19) 07:00" },
+            { "change": 0.35, "date": "(03/19) 07:30" }
+        ]
+    },
+    {
+        "code": "AGRX",
+        "price": 312.80,
+        "lastChange": -0.42,
+        "category": "Agriculture",
+        "eventBoost": 0,
+        "eventRotations": 0,
+        "changes": [
+            { "change": 0.21, "date": "(03/19) 06:00" },
+            { "change": -0.33, "date": "(03/19) 06:30" },
+            { "change": 0.14, "date": "(03/19) 07:00" },
+            { "change": -0.42, "date": "(03/19) 07:30" }
+        ]
+    },
+    {
+        "code": "FLYX",
+        "price": 876.40,
+        "lastChange": 1.15,
+        "category": "Airlines",
+        "eventBoost": 0,
+        "eventRotations": 0,
+        "changes": [
+            { "change": 0.78, "date": "(03/19) 06:00" },
+            { "change": 0.92, "date": "(03/19) 06:30" },
+            { "change": -0.45, "date": "(03/19) 07:00" },
+            { "change": 1.15, "date": "(03/19) 07:30" }
+        ]
+    },
+    {
+        "code": "ALMN",
+        "price": 543.20,
+        "lastChange": -0.68,
+        "category": "Aluminum",
+        "eventBoost": 0,
+        "eventRotations": 0,
+        "changes": [
+            { "change": 0.33, "date": "(03/19) 06:00" },
+            { "change": -0.51, "date": "(03/19) 06:30" },
+            { "change": -0.22, "date": "(03/19) 07:00" },
+            { "change": -0.68, "date": "(03/19) 07:30" }
+        ]
+    },
+    {
+        "code": "SPRT",
+        "price": 1890.75,
+        "lastChange": 0.89,
+        "category": "Athletics & Recreation",
+        "eventBoost": 0,
+        "eventRotations": 0,
+        "changes": [
+            { "change": 0.45, "date": "(03/19) 06:00" },
+            { "change": 0.67, "date": "(03/19) 06:30" },
+            { "change": 0.12, "date": "(03/19) 07:00" },
+            { "change": 0.89, "date": "(03/19) 07:30" }
+        ]
+    },
+    {
+        "code": "AUTM",
+        "price": 2345.60,
+        "lastChange": -1.23,
+        "category": "Auto & Vehicle Manufacturers",
+        "eventBoost": 0,
+        "eventRotations": 0,
+        "changes": [
+            { "change": -0.56, "date": "(03/19) 06:00" },
+            { "change": -0.88, "date": "(03/19) 06:30" },
+            { "change": 0.34, "date": "(03/19) 07:00" },
+            { "change": -1.23, "date": "(03/19) 07:30" }
+        ]
+    },
+    {
+        "code": "BIOX",
+        "price": 4521.30,
+        "lastChange": 2.14,
+        "category": "Biotech",
+        "eventBoost": 0,
+        "eventRotations": 0,
+        "changes": [
+            { "change": 1.45, "date": "(03/19) 06:00" },
+            { "change": 0.78, "date": "(03/19) 06:30" },
+            { "change": 1.92, "date": "(03/19) 07:00" },
+            { "change": 2.14, "date": "(03/19) 07:30" }
+        ]
+    },
+    {
+        "code": "CHEM",
+        "price": 678.90,
+        "lastChange": 0.22,
+        "category": "Chemicals",
+        "eventBoost": 0,
+        "eventRotations": 0,
+        "changes": [
+            { "change": -0.15, "date": "(03/19) 06:00" },
+            { "change": 0.41, "date": "(03/19) 06:30" },
+            { "change": 0.08, "date": "(03/19) 07:00" },
+            { "change": 0.22, "date": "(03/19) 07:30" }
+        ]
+    },
+    {
+        "code": "GLZZ",
+        "price": 234.50,
+        "lastChange": -0.91,
+        "category": "China & Glassware",
+        "eventBoost": 0,
+        "eventRotations": 0,
+        "changes": [
+            { "change": -0.45, "date": "(03/19) 06:00" },
+            { "change": -0.72, "date": "(03/19) 06:30" },
+            { "change": 0.19, "date": "(03/19) 07:00" },
+            { "change": -0.91, "date": "(03/19) 07:30" }
+        ]
+    },
+    {
+        "code": "OILG",
+        "price": 3456.70,
+        "lastChange": -0.54,
+        "category": "Oil & Gas",
+        "eventBoost": 0,
+        "eventRotations": 0,
+        "changes": [
+            { "change": 0.32, "date": "(03/19) 06:00" },
+            { "change": -0.18, "date": "(03/19) 06:30" },
+            { "change": -0.41, "date": "(03/19) 07:00" },
+            { "change": -0.54, "date": "(03/19) 07:30" }
+        ]
+    },
+    {
+        "code": "BROD",
+        "price": 1567.80,
+        "lastChange": 0.47,
+        "category": "Broadcasters",
+        "eventBoost": 0,
+        "eventRotations": 0,
+        "changes": [
+            { "change": 0.11, "date": "(03/19) 06:00" },
+            { "change": 0.29, "date": "(03/19) 06:30" },
+            { "change": 0.55, "date": "(03/19) 07:00" },
+            { "change": 0.47, "date": "(03/19) 07:30" }
+        ]
+    },
+    {
+        "code": "LUCK",
+        "price": 987.60,
+        "lastChange": 1.78,
+        "category": "Casinos/Gambling",
+        "eventBoost": 0,
+        "eventRotations": 0,
+        "changes": [
+            { "change": 0.95, "date": "(03/19) 06:00" },
+            { "change": 1.34, "date": "(03/19) 06:30" },
+            { "change": 0.56, "date": "(03/19) 07:00" },
+            { "change": 1.78, "date": "(03/19) 07:30" }
+        ]
+    },
+    {
+        "code": "MDIA",
+        "price": 2134.50,
+        "lastChange": -0.33,
+        "category": "Media Producers",
+        "eventBoost": 0,
+        "eventRotations": 0,
+        "changes": [
+            { "change": 0.22, "date": "(03/19) 06:00" },
+            { "change": -0.15, "date": "(03/19) 06:30" },
+            { "change": -0.48, "date": "(03/19) 07:00" },
+            { "change": -0.33, "date": "(03/19) 07:30" }
+        ]
+    },
+    {
+        "code": "PBLX",
+        "price": 456.30,
+        "lastChange": -1.45,
+        "category": "Publishing",
+        "eventBoost": 0,
+        "eventRotations": 0,
+        "changes": [
+            { "change": -0.88, "date": "(03/19) 06:00" },
+            { "change": -1.12, "date": "(03/19) 06:30" },
+            { "change": -0.67, "date": "(03/19) 07:00" },
+            { "change": -1.45, "date": "(03/19) 07:30" }
+        ]
+    },
+    {
+        "code": "ENTX",
+        "price": 3789.20,
+        "lastChange": 0.56,
+        "category": "Sports & Theme Parks",
+        "eventBoost": 0,
+        "eventRotations": 0,
+        "changes": [
+            { "change": 0.34, "date": "(03/19) 06:00" },
+            { "change": 0.12, "date": "(03/19) 06:30" },
+            { "change": 0.78, "date": "(03/19) 07:00" },
+            { "change": 0.56, "date": "(03/19) 07:30" }
+        ]
+    },
+    {
+        "code": "GAME",
+        "price": 5678.90,
+        "lastChange": 1.34,
+        "category": "Toys & Video Games",
+        "eventBoost": 0,
+        "eventRotations": 0,
+        "changes": [
+            { "change": 0.89, "date": "(03/19) 06:00" },
+            { "change": 1.15, "date": "(03/19) 06:30" },
+            { "change": 0.72, "date": "(03/19) 07:00" },
+            { "change": 1.34, "date": "(03/19) 07:30" }
+        ]
+    },
+    {
+        "code": "NTWK",
+        "price": 2890.40,
+        "lastChange": -0.18,
+        "category": "TV & Internet Providers",
+        "eventBoost": 0,
+        "eventRotations": 0,
+        "changes": [
+            { "change": 0.05, "date": "(03/19) 06:00" },
+            { "change": -0.22, "date": "(03/19) 06:30" },
+            { "change": -0.11, "date": "(03/19) 07:00" },
+            { "change": -0.18, "date": "(03/19) 07:30" }
+        ]
+    },
+    {
+        "code": "LUXE",
+        "price": 6543.20,
+        "lastChange": 0.73,
+        "category": "Fashion & Luxury",
+        "eventBoost": 0,
+        "eventRotations": 0,
+        "changes": [
+            { "change": 0.44, "date": "(03/19) 06:00" },
+            { "change": 0.61, "date": "(03/19) 06:30" },
+            { "change": 0.38, "date": "(03/19) 07:00" },
+            { "change": 0.73, "date": "(03/19) 07:30" }
+        ]
+    },
+    {
+        "code": "FINM",
+        "price": 4321.00,
+        "lastChange": -0.87,
+        "category": "Financial Marketplaces",
+        "eventBoost": 0,
+        "eventRotations": 0,
+        "changes": [
+            { "change": -0.34, "date": "(03/19) 06:00" },
+            { "change": -0.56, "date": "(03/19) 06:30" },
+            { "change": -0.92, "date": "(03/19) 07:00" },
+            { "change": -0.87, "date": "(03/19) 07:30" }
+        ]
+    },
+    {
+        "code": "GROC",
+        "price": 1234.50,
+        "lastChange": 0.15,
+        "category": "Grocery/Big Box Retailers",
+        "eventBoost": 0,
+        "eventRotations": 0,
+        "changes": [
+            { "change": 0.08, "date": "(03/19) 06:00" },
+            { "change": 0.22, "date": "(03/19) 06:30" },
+            { "change": -0.05, "date": "(03/19) 07:00" },
+            { "change": 0.15, "date": "(03/19) 07:30" }
+        ]
+    },
+    {
+        "code": "HMBD",
+        "price": 3456.80,
+        "lastChange": -1.56,
+        "category": "Homebuilders",
+        "eventBoost": 0,
+        "eventRotations": 0,
+        "changes": [
+            { "change": -0.78, "date": "(03/19) 06:00" },
+            { "change": -1.23, "date": "(03/19) 06:30" },
+            { "change": -0.45, "date": "(03/19) 07:00" },
+            { "change": -1.56, "date": "(03/19) 07:30" }
+        ]
+    },
+    {
+        "code": "BLDM",
+        "price": 789.30,
+        "lastChange": 0.41,
+        "category": "Building Materials",
+        "eventBoost": 0,
+        "eventRotations": 0,
+        "changes": [
+            { "change": 0.18, "date": "(03/19) 06:00" },
+            { "change": 0.35, "date": "(03/19) 06:30" },
+            { "change": 0.52, "date": "(03/19) 07:00" },
+            { "change": 0.41, "date": "(03/19) 07:30" }
+        ]
+    },
+    {
+        "code": "MFGX",
+        "price": 2345.10,
+        "lastChange": 0.28,
+        "category": "Manufacturing",
+        "eventBoost": 0,
+        "eventRotations": 0,
+        "changes": [
+            { "change": 0.15, "date": "(03/19) 06:00" },
+            { "change": 0.09, "date": "(03/19) 06:30" },
+            { "change": 0.34, "date": "(03/19) 07:00" },
+            { "change": 0.28, "date": "(03/19) 07:30" }
+        ]
+    },
+    {
+        "code": "MTLS",
+        "price": 1567.40,
+        "lastChange": -0.76,
+        "category": "Metals",
+        "eventBoost": 0,
+        "eventRotations": 0,
+        "changes": [
+            { "change": -0.22, "date": "(03/19) 06:00" },
+            { "change": -0.58, "date": "(03/19) 06:30" },
+            { "change": -0.41, "date": "(03/19) 07:00" },
+            { "change": -0.76, "date": "(03/19) 07:30" }
+        ]
+    },
+    {
+        "code": "INSR",
+        "price": 890.20,
+        "lastChange": 0.19,
+        "category": "Property & Casualty",
+        "eventBoost": 0,
+        "eventRotations": 0,
+        "changes": [
+            { "change": 0.05, "date": "(03/19) 06:00" },
+            { "change": 0.12, "date": "(03/19) 06:30" },
+            { "change": 0.25, "date": "(03/19) 07:00" },
+            { "change": 0.19, "date": "(03/19) 07:30" }
+        ]
+    },
+    {
+        "code": "BRKR",
+        "price": 5432.10,
+        "lastChange": -0.45,
+        "category": "Investment Brokerage",
+        "eventBoost": 0,
+        "eventRotations": 0,
+        "changes": [
+            { "change": 0.11, "date": "(03/19) 06:00" },
+            { "change": -0.28, "date": "(03/19) 06:30" },
+            { "change": -0.62, "date": "(03/19) 07:00" },
+            { "change": -0.45, "date": "(03/19) 07:30" }
+        ]
+    },
+    {
+        "code": "MEDQ",
+        "price": 7890.50,
+        "lastChange": 1.67,
+        "category": "Medical Devices & Equipment",
+        "eventBoost": 0,
+        "eventRotations": 0,
+        "changes": [
+            { "change": 1.12, "date": "(03/19) 06:00" },
+            { "change": 0.89, "date": "(03/19) 06:30" },
+            { "change": 1.45, "date": "(03/19) 07:00" },
+            { "change": 1.67, "date": "(03/19) 07:30" }
+        ]
+    },
+    {
+        "code": "BNKX",
+        "price": 3210.40,
+        "lastChange": -0.29,
+        "category": "Banks",
+        "eventBoost": 0,
+        "eventRotations": 0,
+        "changes": [
+            { "change": 0.15, "date": "(03/19) 06:00" },
+            { "change": -0.08, "date": "(03/19) 06:30" },
+            { "change": -0.34, "date": "(03/19) 07:00" },
+            { "change": -0.29, "date": "(03/19) 07:30" }
+        ]
+    },
+    {
+        "code": "RSTX",
+        "price": 1456.70,
+        "lastChange": 0.92,
+        "category": "Restaurants",
+        "eventBoost": 0,
+        "eventRotations": 0,
+        "changes": [
+            { "change": 0.55, "date": "(03/19) 06:00" },
+            { "change": 0.78, "date": "(03/19) 06:30" },
+            { "change": 0.41, "date": "(03/19) 07:00" },
+            { "change": 0.92, "date": "(03/19) 07:30" }
+        ]
+    },
+    {
+        "code": "BSFT",
+        "price": 8765.30,
+        "lastChange": 1.89,
+        "category": "Business Software",
+        "eventBoost": 0,
+        "eventRotations": 0,
+        "changes": [
+            { "change": 1.22, "date": "(03/19) 06:00" },
+            { "change": 1.56, "date": "(03/19) 06:30" },
+            { "change": 1.34, "date": "(03/19) 07:00" },
+            { "change": 1.89, "date": "(03/19) 07:30" }
+        ]
+    },
+    {
+        "code": "CYBR",
+        "price": 6789.40,
+        "lastChange": 2.45,
+        "category": "Cybersecurity Software",
+        "eventBoost": 0,
+        "eventRotations": 0,
+        "changes": [
+            { "change": 1.78, "date": "(03/19) 06:00" },
+            { "change": 2.12, "date": "(03/19) 06:30" },
+            { "change": 1.95, "date": "(03/19) 07:00" },
+            { "change": 2.45, "date": "(03/19) 07:30" }
+        ]
+    },
+    {
+        "code": "SOLR",
+        "price": 2345.60,
+        "lastChange": 0.67,
+        "category": "Solar Power",
+        "eventBoost": 0,
+        "eventRotations": 0,
+        "changes": [
+            { "change": 0.33, "date": "(03/19) 06:00" },
+            { "change": 0.51, "date": "(03/19) 06:30" },
+            { "change": 0.42, "date": "(03/19) 07:00" },
+            { "change": 0.67, "date": "(03/19) 07:30" }
+        ]
+    },
+    {
+        "code": "WATR",
+        "price": 567.80,
+        "lastChange": -0.11,
+        "category": "Water",
+        "eventBoost": 0,
+        "eventRotations": 0,
+        "changes": [
+            { "change": 0.08, "date": "(03/19) 06:00" },
+            { "change": -0.05, "date": "(03/19) 06:30" },
+            { "change": -0.14, "date": "(03/19) 07:00" },
+            { "change": -0.11, "date": "(03/19) 07:30" }
+        ]
+    },
+    {
+        "code": "WSTE",
+        "price": 1234.90,
+        "lastChange": 0.31,
+        "category": "Waste Disposal",
+        "eventBoost": 0,
+        "eventRotations": 0,
+        "changes": [
+            { "change": 0.14, "date": "(03/19) 06:00" },
+            { "change": 0.28, "date": "(03/19) 06:30" },
+            { "change": 0.19, "date": "(03/19) 07:00" },
+            { "change": 0.31, "date": "(03/19) 07:30" }
+        ]
+    }
+]
